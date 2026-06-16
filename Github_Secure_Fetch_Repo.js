@@ -10,7 +10,7 @@ export default {
 
     // 2. Fetch from GitHub with your Secret Token
     const githubResponse = await fetch(
-      `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=6`,
+      `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=100`,
       {
         headers: {
           "User-Agent": "Cloudflare-Worker-Portfolio",
